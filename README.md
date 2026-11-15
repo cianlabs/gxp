@@ -16,3 +16,17 @@ test l2_extract/extract_eval/31931_lines ... bench:     7532888 ns/iter (+/- 384
 
 ```
 
+## 2026-11-15T1023Z/bench_output.txt
+```
+test full_pipeline/gxp_rust/44mb ... bench:   118188502 ns/iter (+/- 450828)
+
+test full_pipeline/gnu_grep_pipe/44mb ... bench:   108416798 ns/iter (+/- 418598)
+
+test l1_scan/gxp_rust/44mb ... bench:    29872067 ns/iter (+/- 58125)
+
+test l1_scan/gnu_grep_pipe/44mb ... bench:    39954562 ns/iter (+/- 596977)
+
+test l2_extract/extract_eval/31931_lines ... bench:     7062698 ns/iter (+/- 28065)
+
+```
+
