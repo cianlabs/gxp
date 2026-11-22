@@ -1,0 +1,10 @@
+test full_pipeline/gxp_rust/44mb ... bench:    67849637 ns/iter (+/- 1553163)
+
+test full_pipeline/gnu_grep_pipe/44mb ... bench:    63072196 ns/iter (+/- 570518)
+
+test l1_scan/gxp_rust/44mb ... bench:    19049304 ns/iter (+/- 395355)
+
+test l1_scan/gnu_grep_pipe/44mb ... bench:    27765337 ns/iter (+/- 357553)
+
+test l2_extract/extract_eval/31931_lines ... bench:     4959170 ns/iter (+/- 12524)
+
