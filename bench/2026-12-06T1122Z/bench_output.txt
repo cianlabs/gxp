@@ -1,0 +1,15 @@
+test full_pipeline/gxp_rust/44mb ... Criterion.rs ERROR: error: Failed to access file "/home/runner/work/gxp/gxp/target/criterion/full_pipeline/gxp_rust/44mb/base/sample.json": No such file or directory (os error 2)
+bench:   119832596 ns/iter (+/- 583420)
+
+test full_pipeline/gnu_grep_pipe/44mb ... Criterion.rs ERROR: error: Failed to access file "/home/runner/work/gxp/gxp/target/criterion/full_pipeline/gnu_grep_pipe/44mb/base/sample.json": No such file or directory (os error 2)
+bench:   108192170 ns/iter (+/- 405953)
+
+test l1_scan/gxp_rust/44mb ... Criterion.rs ERROR: error: Failed to access file "/home/runner/work/gxp/gxp/target/criterion/l1_scan/gxp_rust/44mb/base/sample.json": No such file or directory (os error 2)
+bench:    29957556 ns/iter (+/- 86746)
+
+test l1_scan/gnu_grep_pipe/44mb ... Criterion.rs ERROR: error: Failed to access file "/home/runner/work/gxp/gxp/target/criterion/l1_scan/gnu_grep_pipe/44mb/base/sample.json": No such file or directory (os error 2)
+bench:    40856465 ns/iter (+/- 496175)
+
+test l2_extract/extract_eval/31931_lines ... Criterion.rs ERROR: error: Failed to access file "/home/runner/work/gxp/gxp/target/criterion/l2_extract/extract_eval/31931_lines/base/sample.json": No such file or directory (os error 2)
+bench:     7012860 ns/iter (+/- 44600)
+
